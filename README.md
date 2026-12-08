@@ -103,7 +103,9 @@ sign-in pages by itself.
 - **Mockups.** See a design on a shirt in any color, on a lay-flat, folded or model photo.
 - **Order.** Get today's prices, a quick estimate, then a draft order with its exact total, and follow it to tracking.
 - **WooCommerce.** With a store connected: publish a design (you see a preview first), update it, or take it off.
-- **Shopify.** Invite-only, coming soon.
+- **Shopify.** Our Shopify app is live on the Shopify App Store
+  ([Toolbox POD](https://apps.shopify.com/toolbox-pod-ai-print-on-demand)). With it installed: publish a design to
+  your store, match products you already sell, or import your store's products so we fulfill them.
 - **Help.** Open a support request about an order and check on it.
 
 Same prices as the website. No fee to connect and no plan needed to order. The full tool list is in the
